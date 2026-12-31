@@ -24,6 +24,14 @@ Veritabanı ve örnek etkinlikler ilk açılışta oluşur. Örnek verileri yeni
 dotnet test
 ```
 
+## Kod metrikleri
+
+```
+dotnet run --project tools/MetrikOlcer -- src/BiletPlatformu.Domain/BiletPlatformu.Domain.csproj
+```
+
+Kaydedilen ölçümler: [docs/olcumler](docs/olcumler)
+
 ## Mimari
 
 Clean Architecture, bağımlılıklar iş kurallarına doğru:

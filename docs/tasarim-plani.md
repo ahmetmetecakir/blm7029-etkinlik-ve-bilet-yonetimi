@@ -604,7 +604,7 @@ Sonuç bir desenin aleyhine çıkarsa olduğu gibi raporlanır.
 |---|---|---|
 | 1 | Depo ve proje iskeleti | Tamam |
 | 2 | Etkinlik, koltuk ve veritabanı | Tamam |
-| 3 | Fiyat hesaplamanın desensiz sürümü, testleri ve "önce" metrikleri | |
+| 3 | Fiyat hesaplamanın desensiz sürümü, testleri ve "önce" metrikleri | Tamam |
 | 4 | Strategy'ye refactoring, "sonra" metrikleri ve D1 deneyi | |
 | 5 | Factory Method ile bilet türleri | |
 | 6 | State ile yaşam döngüsü, iade ve süre dolması | |
