@@ -1,7 +1,44 @@
 @page "/"
+@using BiletPlatformu.Application.Etkinlikler
+@using BiletPlatformu.Domain.Etkinlikler
+@inject EtkinlikServisi Servis
 
-<PageTitle>Etkinlik ve Bilet</PageTitle>
+<PageTitle>Yaklaşan etkinlikler</PageTitle>
 
-<h1>Etkinlik ve Bilet Yönetim Platformu</h1>
+<h1>Yaklaşan etkinlikler</h1>
 
-<p>Etkinlikler yakında burada listelenecek.</p>
+@if (_etkinlikler.Count == 0)
+{
+    <p>Şu anda satışta etkinlik yok.</p>
+}
+else
+{
+    <ul class="etkinlik-listesi">
+        @foreach (var etkinlik in _etkinlikler)
+        {
+            <li class="etkinlik">
+                <time class="etkinlik-tarih" datetime="@etkinlik.Baslangic.ToString("s")">
+                    <strong>@etkinlik.Baslangic.ToString("%d")</strong>
+                    @etkinlik.Baslangic.ToString("MMMM")
+                </time>
+                <div class="etkinlik-bilgi">
+                    <h2>@etkinlik.Ad</h2>
+                    <p>@etkinlik.Aciklama</p>
+                    <p class="etkinlik-yer">
+                        @etkinlik.Mekan, @etkinlik.Baslangic.ToString("dddd HH:mm")
+                    </p>
+                </div>
+                <div class="etkinlik-fiyat">
+                    <strong>@etkinlik.TemelFiyat.ToString("N2") TL</strong>
+                    <span>@etkinlik.Koltuklar.Count koltuk</span>
+                </div>
+            </li>
+        }
+    </ul>
+}
+
+@code {
+    private IReadOnlyList<Etkinlik> _etkinlikler = [];
+
+    protected override async Task OnInitializedAsync() => _etkinlikler = await Servis.YaklasanlariListeleAsync();
+}

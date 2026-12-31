@@ -4,7 +4,7 @@ BLM7029 Tasarım Şablonları dersi projesi (Marmara Üniversitesi, 2026-2027 G�
 
 Organizatörün etkinlik açtığı, katılımcının koltuk seçip bilet aldığı, kapı görevlisinin bileti okuttuğu bir web uygulaması.
 
-> **Durum:** Proje iskeleti hazır, özellikler geliştiriliyor. Yapım sırası [tasarım planında](docs/tasarim-plani.md#6-yapım-sırası).
+> **Durum:** Etkinlik listesi çalışıyor, bilet işlemleri geliştiriliyor. Yapım sırası [tasarım planında](docs/tasarim-plani.md#6-yapım-sırası).
 
 ## Çalıştırma
 
@@ -15,6 +15,8 @@ dotnet run --project src/BiletPlatformu.Web
 ```
 
 Ardından tarayıcıda http://localhost:5070 adresini açın.
+
+Veritabanı ve örnek etkinlikler ilk açılışta oluşur. Örnek verileri yenilemek için `src/BiletPlatformu.Web/bilet.db` dosyasını silip uygulamayı yeniden başlatın.
 
 ## Testler
 
