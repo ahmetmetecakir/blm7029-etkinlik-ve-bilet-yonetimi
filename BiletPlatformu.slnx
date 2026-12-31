@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BiletPlatformu.Application/BiletPlatformu.Application.csproj" />
+    <Project Path="src/BiletPlatformu.Domain/BiletPlatformu.Domain.csproj" />
+    <Project Path="src/BiletPlatformu.Infrastructure/BiletPlatformu.Infrastructure.csproj" />
+    <Project Path="src/BiletPlatformu.Web/BiletPlatformu.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BiletPlatformu.Tests/BiletPlatformu.Tests.csproj" />
+  </Folder>
+</Solution>

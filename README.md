@@ -1,0 +1,46 @@
+# Etkinlik ve Bilet Yönetim Platformu
+
+BLM7029 Tasarım Şablonları dersi projesi (Marmara Üniversitesi, 2026-2027 Güz).
+
+Organizatörün etkinlik açtığı, katılımcının koltuk seçip bilet aldığı, kapı görevlisinin bileti okuttuğu bir web uygulaması.
+
+> **Durum:** Proje iskeleti hazır, özellikler geliştiriliyor. Yapım sırası [tasarım planında](docs/tasarim-plani.md#6-yapım-sırası).
+
+## Çalıştırma
+
+Gereken: [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+
+```
+dotnet run --project src/BiletPlatformu.Web
+```
+
+Ardından tarayıcıda http://localhost:5070 adresini açın.
+
+## Testler
+
+```
+dotnet test
+```
+
+## Mimari
+
+Bağımlılıkları içe dönük katmanlı mimari:
+
+| Proje | Sorumluluk |
+|---|---|
+| `BiletPlatformu.Domain` | İş kuralları ve depo arayüzleri |
+| `BiletPlatformu.Application` | Kullanım senaryoları |
+| `BiletPlatformu.Infrastructure` | Veritabanı ve bildirimler |
+| `BiletPlatformu.Web` | Blazor arayüzü |
+| `BiletPlatformu.Tests` | Birim testleri |
+
+## Planlanan tasarım desenleri
+
+| Desen | Çözdüğü problem |
+|---|---|
+| Strategy | Değişen fiyat ve indirim kuralları |
+| State | Biletin yaşam döngüsü ve izinli geçişler |
+| Observer | Satış ve iptal sonrası tepkiler |
+| Factory Method | Farklı bilet türlerinin oluşturulması |
+
+Gerekçeler, elenen alternatifler ve UML diyagramları: [docs/tasarim-plani.md](docs/tasarim-plani.md)
