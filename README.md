@@ -4,7 +4,7 @@ BLM7029 Tasarım Şablonları dersi projesi (Marmara Üniversitesi, 2026-2027 G�
 
 Organizatörün etkinlik açtığı, katılımcının koltuk seçip bilet aldığı, kapı görevlisinin bileti okuttuğu bir web uygulaması.
 
-> **Durum:** Proje iskeleti hazır, özellikler geliştiriliyor. Yapım sırası [tasarım planında](docs/tasarim-plani.md#6-yapım-sırası).
+> **Durum:** Etkinlik listesi çalışıyor, bilet işlemleri geliştiriliyor. Yapım sırası [tasarım planında](docs/tasarim-plani.md#11-yapım-sırası).
 
 ## Çalıştırma
 
@@ -16,6 +16,8 @@ dotnet run --project src/BiletPlatformu.Web
 
 Ardından tarayıcıda http://localhost:5070 adresini açın.
 
+Veritabanı ve örnek etkinlikler ilk açılışta oluşur. Örnek verileri yenilemek için `src/BiletPlatformu.Web/bilet.db` dosyasını silip uygulamayı yeniden başlatın.
+
 ## Testler
 
 ```
@@ -24,7 +26,7 @@ dotnet test
 
 ## Mimari
 
-Bağımlılıkları içe dönük katmanlı mimari:
+Clean Architecture, bağımlılıklar iş kurallarına doğru:
 
 | Proje | Sorumluluk |
 |---|---|
@@ -42,5 +44,6 @@ Bağımlılıkları içe dönük katmanlı mimari:
 | State | Biletin yaşam döngüsü ve izinli geçişler |
 | Observer | Satış ve iptal sonrası tepkiler |
 | Factory Method | Farklı bilet türlerinin oluşturulması |
+| Proxy | İşlemlerin role göre denetlenmesi |
 
-Gerekçeler, elenen alternatifler ve UML diyagramları: [docs/tasarim-plani.md](docs/tasarim-plani.md)
+Neden bu desenler, neden diğerleri değil: [docs/tasarim-plani.md](docs/tasarim-plani.md)
